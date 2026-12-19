@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود و ثبت‌نام بازیکن — Daylight Pitch Arcade</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E85D04',
+        'pitch-turf': '#166C3B',
+        'pitch-turf-light': '#358652',
+        'success': '#146B3A',
+        'light-primary': '#005128',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#146B3A',
+        'light-on-primary-container': '#97E9AB',
+        'light-secondary': '#A33E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD6C1A',
+        'light-on-secondary-container': '#581E00',
+        'light-tertiary': '#792B38',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FBF3',
+        'light-on-background': '#181D18',
+        'light-surface': '#F7FBF3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5ED',
+        'light-surface-container': '#EBEFE8',
+        'light-surface-container-high': '#E5E9E2',
+        'light-on-surface': '#181D18',
+        'light-surface-variant': '#DBE5D9',
+        'light-on-surface-variant': '#3F4940',
+        'light-outline': '#6F7A70',
+        'light-outline-variant': '#BFC9BE',
+        'dark-primary': '#87D89C',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#146B3A',
+        'dark-on-primary-container': '#97E9AB',
+        'dark-secondary': '#FFB596',
+        'dark-on-secondary': '#581E00',
+        'dark-secondary-container': '#F26411',
+        'dark-on-secondary-container': '#3B1200',
+        'dark-tertiary': '#FFB2B9',
+        'dark-on-tertiary': '#5D1523',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101410',
+        'dark-on-background': '#E0E4DD',
+        'dark-surface': '#101410',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D18',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#272B27',
+        'dark-on-surface': '#E0E4DD',
+        'dark-surface-variant': '#3F4940',
+        'dark-on-surface-variant': '#BFC9BE',
+        'dark-outline': '#899389',
+        'dark-outline-variant': '#3F4940',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Rubik"', 'sans-serif'],
+        'headline': ['"Rubik"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'shot-flight': '380ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'shot-flight': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'shot-flight': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <main class="min-h-[1024px] w-full flex flex-col items-center justify-center p-page-margin md:p-gutter-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <section aria-label="فرم ورود و ثبت‌نام" class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+      <!-- Brand Identity -->
+      <div class="flex flex-col items-center text-center gap-gutter-xs">
+        <div class="w-12 h-12 rounded-full bg-pitch-turf flex items-center justify-center text-light-on-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">sports_soccer</span>
+        </div>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">حساب کاربری بازیکن</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-balance">
+          برای ذخیره سکه‌ها، کوپن‌ها، اسکین‌ها و دعوت از دوستان وارد شو یا ثبت‌نام کن.
+        </p>
+      </div>
+
+      <!-- Mode Switcher Tabs -->
+      <div class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant" role="tablist">
+        <button id="tab-login" type="button" role="tab" aria-selected="true" class="py-gutter-xs px-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">ورود</button>
+        <button id="tab-register" type="button" role="tab" aria-selected="false" class="py-gutter-xs px-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg">ثبت‌نام جدید</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" class="flex flex-col gap-gutter-sm">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">شماره موبایل یا ایمیل</span>
+          <input id="login-identifier" type="text" required placeholder="09123456789" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-0">
+        </label>
+
+        <div id="login-pass-group" class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant">رمز عبور</span>
+            <button id="forgot-pass-btn" type="button" class="font-label text-label-sm text-light-secondary hover:underline">فراموشی رمز عبور؟</button>
+          </div>
+          <div class="relative flex items-center">
+            <input id="login-password" type="password" required placeholder="••••••••" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-0">
+            <button id="toggle-login-pass" type="button" aria-label="نمایش یا مخفی کردن رمز" class="absolute left-2 text-light-on-surface-variant hover:text-light-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-gutter-xs w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+          <span>ورود به حساب</span>
+        </button>
+
+        <button id="otp-login-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">sms</span>
+          <span>ورود سریع با شماره موبایل (کد پیامکی)</span>
+        </button>
+      </form>
+
+      <!-- Register Form (Minimal: Phone/Email + Password only) -->
+      <form id="register-form" hidden class="flex flex-col gap-gutter-sm">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">شماره موبایل یا ایمیل</span>
+          <input id="reg-identifier" type="text" required placeholder="09123456789" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-0">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">رمز عبور</span>
+          <div class="relative flex items-center">
+            <input id="reg-password" type="password" required minlength="4" placeholder="حداقل ۴ کاراکتر" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-0">
+            <button id="toggle-reg-pass" type="button" aria-label="نمایش یا مخفی کردن رمز" class="absolute left-2 text-light-on-surface-variant hover:text-light-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <button type="submit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="mt-gutter-xs w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+          <span>ثبت‌نام سریع</span>
+        </button>
+      </form>
+
+      <!-- Forgot Password / Phone OTP Form -->
+      <form id="forgot-form" hidden class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span id="forgot-title" class="font-title text-title-md text-light-on-surface">بازیابی رمز عبور</span>
+          <button id="back-to-login-btn" type="button" class="font-label text-label-sm text-light-primary hover:underline">بازگشت به ورود</button>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">شماره موبایل یا ایمیل</span>
+          <div class="flex items-center gap-gutter-xs">
+            <input id="forgot-identifier" type="text" required placeholder="09123456789" class="flex-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-0">
+            <button id="send-code-btn" type="button" class="px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container">ارسال کد</button>
+          </div>
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">کد تایید ۴ رقمی</span>
+          <input id="forgot-otp" type="text" maxlength="6" required placeholder="مثلاً: 4821" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-0">
+        </label>
+
+        <label id="forgot-newpass-wrap" class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">رمز عبور جدید</span>
+          <input id="forgot-newpass" type="password" minlength="4" placeholder="رمز جدید را وارد کنید" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-0">
+        </label>
+
+        <button id="forgot-submit-btn" type="submit" class="mt-gutter-xs w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock_reset</span>
+          <span id="forgot-submit-label">تغییر رمز و ورود</span>
+        </button>
+      </form>
+
+      <p id="auth-feedback" role="status" class="font-label text-label-sm text-center text-light-primary"></p>
+
+      <!-- Declarative Success Action -->
+      <div id="auth-success-box" hidden class="p-gutter-md rounded bg-light-surface-container-low border border-light-primary flex flex-col items-center gap-gutter-sm text-center">
+        <span class="font-title text-title-md text-light-primary">حساب کاربری شما آماده است!</span>
+        <a href="../profile-dashboard/ProfileDashboard.html" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          <span>ورود به داشبورد و پروفایل من</span>
+        </a>
+      </div>
+
+      <!-- Guest / Return Links -->
+      <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+        <a href="../penalty-shootout/PenaltyShootout.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">ادامه به عنوان مهمان در زمین بازی</a>
+        <a href="../profile-dashboard/ProfileDashboard.html" class="font-label text-label-sm text-light-primary">مشاهده پروفایل من</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const KEYS = {
+        account: 'stitch_penalty_user_account',
+        loggedIn: 'stitch_penalty_logged_in',
+        username: 'stitch_penalty_profile_username',
+        phone: 'stitch_penalty_profile_phone'
+      };
+
+      const tabLogin = document.getElementById('tab-login');
+      const tabRegister = document.getElementById('tab-register');
+      const loginForm = document.getElementById('login-form');
+      const registerForm = document.getElementById('register-form');
+      const forgotForm = document.getElementById('forgot-form');
+      const forgotTitle = document.getElementById('forgot-title');
+      const forgotNewpassWrap = document.getElementById('forgot-newpass-wrap');
+      const forgotNewpassInput = document.getElementById('forgot-newpass');
+      const forgotSubmitLabel = document.getElementById('forgot-submit-label');
+      const feedback = document.getElementById('auth-feedback');
+      const successBox = document.getElementById('auth-success-box');
+
+      let subMode = 'forgot';
+
+      function setMode(mode) {
+        successBox.hidden = true;
+        forgotForm.hidden = true;
+        if (mode === 'login') {
+          loginForm.hidden = false;
+          registerForm.hidden = true;
+          tabLogin.className = 'py-gutter-xs px-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg';
+          tabRegister.className = 'py-gutter-xs px-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg';
+        } else {
+          loginForm.hidden = true;
+          registerForm.hidden = false;
+          tabRegister.className = 'py-gutter-xs px-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg';
+          tabLogin.className = 'py-gutter-xs px-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg';
+        }
+        feedback.textContent = '';
+      }
+
+      tabLogin.addEventListener('click', function () { setMode('login'); });
+      tabRegister.addEventListener('click', function () { setMode('register'); });
+
+      document.getElementById('forgot-pass-btn').addEventListener('click', function () {
+        subMode = 'forgot';
+        loginForm.hidden = true;
+        registerForm.hidden = true;
+        forgotForm.hidden = false;
+        successBox.hidden = true;
+        forgotTitle.textContent = 'بازیابی رمز عبور';
+        forgotNewpassWrap.hidden = false;
+        forgotNewpassInput.required = true;
+        forgotSubmitLabel.textContent = 'تغییر رمز و ورود';
+        feedback.textContent = '';
+      });
+
+      document.getElementById('otp-login-btn').addEventListener('click', function () {
+        subMode = 'otp';
+        loginForm.hidden = true;
+        registerForm.hidden = true;
+        forgotForm.hidden = false;
+        successBox.hidden = true;
+        forgotTitle.textContent = 'ورود سریع با شماره موبایل';
+        forgotNewpassWrap.hidden = true;
+        forgotNewpassInput.required = false;
+        forgotSubmitLabel.textContent = 'تایید کد و ورود';
+        const currentId = document.getElementById('login-identifier').value.trim();
+        if (currentId) document.getElementById('forgot-identifier').value = currentId;
+        feedback.textContent = '';
+      });
+
+      document.getElementById('back-to-login-btn').addEventListener('click', function () {
+        setMode('login');
+      });
+
+      document.getElementById('send-code-btn').addEventListener('click', function () {
+        const idVal = document.getElementById('forgot-identifier').value.trim();
+        if (!idVal) {
+          feedback.textContent = 'ابتدا شماره موبایل یا ایمیل را وارد کنید.';
+          return;
+        }
+        feedback.textContent = 'کد تایید ۴ رقمی (۴۸۲۱) برای ' + idVal + ' ارسال شد.';
+      });
+
+      function bindPassToggle(btnId, inputId) {
+        const btn = document.getElementById(btnId);
+        const input = document.getElementById(inputId);
+        btn.addEventListener('click', function () {
+          input.type = input.type === 'password' ? 'text' : 'password';
+        });
+      }
+      bindPassToggle('toggle-login-pass', 'login-password');
+      bindPassToggle('toggle-reg-pass', 'reg-password');
+
+      loginForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const idVal = document.getElementById('login-identifier').value.trim();
+        const p = document.getElementById('login-password').value;
+        if (!idVal || !p) return;
+
+        try {
+          const savedRaw = localStorage.getItem(KEYS.account);
+          if (savedRaw) {
+            const saved = JSON.parse(savedRaw);
+            if (saved.identifier === idVal && saved.password !== p) {
+              feedback.textContent = 'رمز عبور نادرست است. از «فراموشی رمز عبور» استفاده کنید.';
+              return;
+            }
+          }
+          localStorage.setItem(KEYS.loggedIn, '1');
+          localStorage.setItem(KEYS.username, idVal);
+          localStorage.setItem(KEYS.phone, idVal);
+        } catch (err) {}
+
+        feedback.textContent = 'ورود با موفقیت انجام شد!';
+        successBox.hidden = false;
+      });
+
+      registerForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const idVal = document.getElementById('reg-identifier').value.trim();
+        const p = document.getElementById('reg-password').value;
+        if (!idVal || !p) return;
+
+        try {
+          localStorage.setItem(KEYS.account, JSON.stringify({ identifier: idVal, password: p }));
+          localStorage.setItem(KEYS.loggedIn, '1');
+          localStorage.setItem(KEYS.username, idVal);
+          localStorage.setItem(KEYS.phone, idVal);
+        } catch (err) {}
+
+        feedback.textContent = 'ثبت‌نام با موفقیت انجام شد!';
+        successBox.hidden = false;
+      });
+
+      forgotForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const idVal = document.getElementById('forgot-identifier').value.trim();
+        const otp = document.getElementById('forgot-otp').value.trim();
+        const newPass = forgotNewpassInput.value;
+        if (!idVal || !otp) return;
+
+        try {
+          if (subMode === 'forgot' && newPass) {
+            localStorage.setItem(KEYS.account, JSON.stringify({ identifier: idVal, password: newPass }));
+          }
+          localStorage.setItem(KEYS.loggedIn, '1');
+          localStorage.setItem(KEYS.username, idVal);
+          localStorage.setItem(KEYS.phone, idVal);
+        } catch (err) {}
+
+        feedback.textContent = subMode === 'forgot'
+          ? 'رمز عبور با موفقیت تغییر یافت و وارد شدید!'
+          : 'تایید پیامکی انجام شد و وارد شدید!';
+        successBox.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

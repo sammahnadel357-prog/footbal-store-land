@@ -1,0 +1,785 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فروشگاه اسکین و آواتار بازیکنان — Daylight Pitch Arcade</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E85D04',
+        'pitch-turf': '#166C3B',
+        'pitch-turf-light': '#358652',
+        'success': '#146B3A',
+        'light-primary': '#005128',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#146B3A',
+        'light-on-primary-container': '#97E9AB',
+        'light-secondary': '#A33E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD6C1A',
+        'light-on-secondary-container': '#581E00',
+        'light-tertiary': '#792B38',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FBF3',
+        'light-on-background': '#181D18',
+        'light-surface': '#F7FBF3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5ED',
+        'light-surface-container': '#EBEFE8',
+        'light-surface-container-high': '#E5E9E2',
+        'light-on-surface': '#181D18',
+        'light-surface-variant': '#DBE5D9',
+        'light-on-surface-variant': '#3F4940',
+        'light-outline': '#6F7A70',
+        'light-outline-variant': '#BFC9BE',
+        'dark-primary': '#87D89C',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#146B3A',
+        'dark-on-primary-container': '#97E9AB',
+        'dark-secondary': '#FFB596',
+        'dark-on-secondary': '#581E00',
+        'dark-secondary-container': '#F26411',
+        'dark-on-secondary-container': '#3B1200',
+        'dark-tertiary': '#FFB2B9',
+        'dark-on-tertiary': '#5D1523',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101410',
+        'dark-on-background': '#E0E4DD',
+        'dark-surface': '#101410',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D18',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#272B27',
+        'dark-on-surface': '#E0E4DD',
+        'dark-surface-variant': '#3F4940',
+        'dark-on-surface-variant': '#BFC9BE',
+        'dark-outline': '#899389',
+        'dark-outline-variant': '#3F4940',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Rubik"', 'sans-serif'],
+        'headline': ['"Rubik"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'shot-flight': '380ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'shot-flight': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'shot-flight': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @keyframes roblox-idle {
+      0%, 100% { transform: translateY(0px) scaleY(1); }
+      50% { transform: translateY(-4px) scaleY(1.02); }
+    }
+    @keyframes roblox-celebrate {
+      0%, 100% { transform: translateY(0px) scale(1) rotate(0deg); }
+      30% { transform: translateY(-12px) scale(1.06) rotate(-4deg); }
+      65% { transform: translateY(-8px) scale(1.06) rotate(4deg); }
+    }
+    .animate-roblox-idle {
+      animation: roblox-idle 1.4s ease-in-out infinite;
+      transform-origin: center bottom;
+    }
+    .animate-roblox-celebrate {
+      animation: roblox-celebrate 580ms ease-in-out infinite;
+      transform-origin: center bottom;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <main class="min-h-[1024px] w-full flex flex-col items-center p-page-margin md:p-gutter-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="w-full max-w-4xl mx-auto flex flex-col gap-gutter-md">
+
+      <!-- Contextual Shop Header -->
+      <header data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md md:px-gutter-lg md:py-gutter-md shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <a href="../penalty-shootout/PenaltyShootout.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              <span data-design-text-token="label-sm">بازگشت به زمین بازی</span>
+            </a>
+
+            <div class="flex flex-col">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">فروشگاه اسکین و آواتار بازیکنان</h1>
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">آواتار ورزشی خودت را برای مهاجم و دروازه‌بان شخصی‌سازی کن</p>
+            </div>
+          </div>
+
+          <!-- Currency & Coupon Exchange -->
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg" aria-label="موجودی سکه طلا">
+              <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">monetization_on</span>
+              <span id="coin-balance" class="font-mono tabular-nums">30</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">سکه</span>
+            </div>
+
+            <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg" aria-label="موجودی کوپن">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">confirmation_number</span>
+              <span id="coupon-balance" class="font-mono tabular-nums">0</span>
+              <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">کوپن</span>
+            </div>
+
+            <button id="convert-coupon-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change hover:bg-light-primary-container active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">currency_exchange</span>
+              <span data-design-text-token="label-sm">تبدیل ۱ کوپن به ۵۰ سکه</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Live Stylized Football Avatar Preview Stage -->
+      <section aria-label="پیش‌نمایش زنده آواتار بازیکن" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md md:p-gutter-lg shadow-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+        <!-- Avatar Pedestal -->
+        <div class="md:col-span-5 rounded-md bg-pitch-turf border border-light-outline-variant p-gutter-lg flex flex-col items-center justify-center gap-gutter-md relative overflow-hidden">
+          <div class="flex items-center gap-gutter-xs">
+            <span id="preview-rarity-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant">کلاسیک</span>
+            <span id="preview-role-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-sm">مهاجم</span>
+          </div>
+
+          <svg id="preview-avatar-svg" class="animate-roblox-idle" width="156" height="190" viewBox="0 0 96 118" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="48" cy="112" rx="28" ry="5" fill="rgba(0,0,0,0.34)"></ellipse>
+            <!-- Athletic Shorts, Socks & Cleats -->
+            <rect x="29" y="72" width="17" height="16" rx="4" fill="#1E293B" stroke="#0F172A" stroke-width="1.8"></rect>
+            <rect x="50" y="72" width="17" height="16" rx="4" fill="#1E293B" stroke="#0F172A" stroke-width="1.8"></rect>
+            <rect x="31" y="86" width="13" height="16" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"></rect>
+            <rect x="52" y="86" width="13" height="16" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"></rect>
+            <rect x="31" y="88" width="13" height="3" fill="#005128" opacity="0.65"></rect>
+            <rect x="52" y="88" width="13" height="3" fill="#005128" opacity="0.65"></rect>
+            <rect x="29" y="100" width="17" height="9" rx="4" fill="#0F172A"></rect>
+            <rect x="50" y="100" width="17" height="9" rx="4" fill="#0F172A"></rect>
+            <rect x="32" y="102" width="10" height="2" rx="1" fill="#FFFFFF" opacity="0.7"></rect>
+            <rect x="53" y="102" width="10" height="2" rx="1" fill="#FFFFFF" opacity="0.7"></rect>
+            <!-- Athletic Arms & Hands -->
+            <rect id="pv-arm-l" x="13" y="39" width="13" height="28" rx="6" transform="rotate(8 19 39)" fill="#005128" stroke="#181D18" stroke-width="1.8"></rect>
+            <rect id="pv-arm-r" x="70" y="39" width="13" height="28" rx="6" transform="rotate(-8 76 39)" fill="#005128" stroke="#181D18" stroke-width="1.8"></rect>
+            <circle id="pv-hand-l" cx="17" cy="68" r="5.5" fill="#F3C6A5" stroke="#181D18" stroke-width="1.6"></circle>
+            <circle id="pv-hand-r" cx="79" cy="68" r="5.5" fill="#F3C6A5" stroke="#181D18" stroke-width="1.6"></circle>
+            <!-- Athletic Football Jersey -->
+            <rect id="pv-jersey" x="27" y="37" width="42" height="38" rx="8" fill="#005128" stroke="#181D18" stroke-width="2"></rect>
+            <path d="M39 37 Q48 44 57 37" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"></path>
+            <text id="pv-number" x="48" y="63" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-size="18" font-weight="700">10</text>
+            <!-- Smooth Stylized Athletic Head -->
+            <rect id="pv-head" x="33" y="9" width="30" height="28" rx="12" fill="#F3C6A5" stroke="#181D18" stroke-width="2"></rect>
+            <circle cx="42" cy="21" r="2.2" fill="#181D18"></circle>
+            <circle cx="54" cy="21" r="2.2" fill="#181D18"></circle>
+            <circle cx="42.7" cy="20.2" r="0.7" fill="#FFFFFF"></circle>
+            <circle cx="54.7" cy="20.2" r="0.7" fill="#FFFFFF"></circle>
+            <path d="M42 28 Q48 32 54 28" stroke="#181D18" stroke-width="2" stroke-linecap="round" fill="none"></path>
+            <g id="pv-headgear">
+              <rect x="32" y="5" width="32" height="8" rx="4" fill="#181D18"></rect>
+            </g>
+            <g id="pv-crown" hidden>
+              <path d="M35 7 L38 0 L44 5 L48 -1 L52 5 L58 0 L61 7 Z" fill="#FBBF24" stroke="#78350F" stroke-width="1.5"></path>
+            </g>
+          </svg>
+
+          <!-- Pose & Role Controls -->
+          <div class="flex flex-wrap items-center justify-center gap-gutter-xs">
+            <button id="role-striker-btn" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant">حالت مهاجم</button>
+            <button id="role-keeper-btn" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm border border-light-primary">حالت دروازه‌بان</button>
+            <button id="pose-toggle-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">celebration</span>
+              <span>انیمیشن خوشحالی</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Selected Skin Details & Quick Equip -->
+        <div class="md:col-span-7 flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">آیتم انتخاب‌شده</span>
+            <h2 id="preview-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">کیت استادیوم کلاسیک</h2>
+            <p id="preview-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+              آواتار ورزشی استاندارد با پیراهن سبز استادیوم، آماده برای ضربات پنالتی.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm">
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">شماره پیراهن</span>
+              <span id="preview-num-stat" class="font-mono text-title-lg font-bold text-light-on-surface tabular-nums">#10</span>
+            </div>
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">سطح کمیابی</span>
+              <span id="preview-rarity-stat" class="font-title text-title-md text-light-primary">کلاسیک</span>
+            </div>
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">قیمت اسکین</span>
+              <span id="preview-price-stat" class="font-mono text-title-lg font-bold text-light-secondary tabular-nums">رایگان</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button id="preview-action-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+              <span id="preview-action-label" data-design-text-token="label-lg">فعال در زمین</span>
+            </button>
+            <p id="shop-feedback" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+              روی هر اسکین کلیک کن تا پیش‌نمایش زنده آن را ببینی.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div id="category-tabs" class="inline-flex flex-wrap items-center p-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant gap-gutter-xs" role="tablist" aria-label="دسته‌بندی اسکین‌ها">
+          <button type="button" data-cat="all" class="cat-tab px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">همه اسکین‌ها (۹)</button>
+          <button type="button" data-cat="player" class="cat-tab px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm">ستاره‌های فوتبال</button>
+          <button type="button" data-cat="keeper" class="cat-tab px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm">اسکین دروازه‌بان</button>
+          <button type="button" data-cat="accessory" class="cat-tab px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm">کلاه و تاج ویژه</button>
+        </div>
+
+        <span id="unlocked-counter" class="font-label text-label-sm text-light-on-surface-variant">باز شده: ۱ از ۹</span>
+      </div>
+
+      <!-- Skins & Avatars Catalog Grid -->
+      <section aria-label="لیست اسکین‌ها و آواتارهای بازیکنان">
+        <div id="skins-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const COINS_KEY = 'stitch_penalty_coins';
+      const COUPONS_KEY = 'stitch_penalty_coupons';
+      const UNLOCKED_KEY = 'stitch_penalty_unlocked';
+      const EQUIPPED_PLAYER_KEY = 'stitch_penalty_player';
+      const CROWN_KEY = 'stitch_penalty_roblox_crown';
+
+      const SKINS = [
+        {
+          id: 'default',
+          cat: 'player',
+          name: 'کیت استادیوم کلاسیک',
+          desc: 'بازیکن استاندارد با پیراهن سبز استادیوم، آماده برای ضربات پنالتی.',
+          number: '10',
+          color: '#005128',
+          price: 0,
+          rarity: 'کلاسیک',
+          hair: '<rect x="32" y="5" width="32" height="8" rx="4" fill="#181D18"/>'
+        },
+        {
+          id: 'messi',
+          cat: 'player',
+          name: 'کیت کلاسیک لیونل مسی',
+          desc: 'ستاره شماره ۱۰ با پیراهن آبی آسمانی، مدل مو و ریش کلاسیک.',
+          number: '10',
+          color: '#0284C7',
+          price: 500,
+          rarity: 'حماسی',
+          hair: '<rect x="32" y="5" width="32" height="8" rx="4" fill="#3E2723"/><rect x="36" y="30" width="24" height="5" rx="2.5" fill="#3E2723" opacity="0.85"/>'
+        },
+        {
+          id: 'ronaldo',
+          cat: 'player',
+          name: 'کیت آتشین کریستیانو رونالدو',
+          desc: 'اسکین شماره ۷ با پیراهن قرمز آتشین و مدل موی تیز و ورزشی.',
+          number: '7',
+          color: '#BA1A1A',
+          price: 500,
+          rarity: 'حماسی',
+          hair: '<path d="M32 12 L37 2 L43 7 L48 1 L53 7 L59 2 L64 12 Z" fill="#181D18"/>'
+        },
+        {
+          id: 'maradona',
+          cat: 'player',
+          name: 'کیت افسانه‌ای دیگو مارادونا',
+          desc: 'اسکین افسانه‌ای شماره ۱۰ با موهای پرپشت کلاسیک و پیراهن آبی.',
+          number: '10',
+          color: '#2563EB',
+          price: 700,
+          rarity: 'افسانه‌ای',
+          hair: '<rect x="29" y="3" width="38" height="11" rx="5" fill="#181D18"/><rect x="28" y="9" width="6" height="11" rx="3" fill="#181D18"/><rect x="62" y="9" width="6" height="11" rx="3" fill="#181D18"/>'
+        },
+        {
+          id: 'neymar',
+          cat: 'player',
+          name: 'نیمار جونیور طلایی',
+          desc: 'اسکین تکنیکی با موی طلایی روشن و کیت زرد درخشان زمین مسابقه.',
+          number: '10',
+          color: '#D97706',
+          price: 450,
+          rarity: 'حماسی',
+          hair: '<rect x="32" y="3" width="32" height="9" rx="4.5" fill="#FBBF24"/>'
+        },
+        {
+          id: 'mbappe',
+          cat: 'player',
+          name: 'کیلیان امباپه آبی',
+          desc: 'مهاجم سرعتی با پیراهن سرمه‌ای تیره و استایل مدرن ورزشی.',
+          number: '9',
+          color: '#1E3A8A',
+          price: 650,
+          rarity: 'افسانه‌ای',
+          hair: '<rect x="33" y="6" width="30" height="6" rx="3" fill="#181D18"/>'
+        },
+        {
+          id: 'keeper_cyber',
+          cat: 'keeper',
+          name: 'دروازه‌بان ربات سایبری',
+          desc: 'کلاه و عینک سایبری آبی نئونی با دستکش‌های تقویت‌شده.',
+          number: '1',
+          color: '#0284C7',
+          price: 350,
+          rarity: 'حماسی',
+          hair: '<rect x="31" y="5" width="34" height="9" rx="4" fill="#334155" stroke="#181D18" stroke-width="1.5"/><rect x="35" y="16" width="26" height="8" rx="4" fill="#38BDF8" stroke="#181D18" stroke-width="1.5"/>'
+        },
+        {
+          id: 'keeper_knight',
+          cat: 'keeper',
+          name: 'شوالیه افسانه‌ای دروازه',
+          desc: 'کلاهخود زرهی فولادی برای محافظت از دروازه در ضربات سخت.',
+          number: '1',
+          color: '#475569',
+          price: 600,
+          rarity: 'افسانه‌ای',
+          hair: '<rect x="31" y="4" width="34" height="14" rx="5" fill="#94A3B8" stroke="#181D18" stroke-width="1.8"/><rect x="38" y="16" width="20" height="5" rx="2" fill="#181D18"/>'
+        },
+        {
+          id: 'crown_gold',
+          cat: 'accessory',
+          name: 'تاج قهرمانی طلایی',
+          desc: 'تاج طلایی سلطنتی که روی سر هر اسکینی قرار می‌گیرد و بازیکن را متمایز می‌کند.',
+          number: '★',
+          color: '#D97706',
+          price: 800,
+          rarity: 'افسانه‌ای',
+          hair: '<rect x="32" y="5" width="32" height="8" rx="4" fill="#181D18"/>',
+          isCrown: true
+        }
+      ];
+
+      let goldCoins = 30;
+      let coupons = 0;
+      let unlockedItems = ['default', 'ball_classic'];
+      let equippedPlayer = 'default';
+      let hasCrownEquipped = false;
+
+      let activeCategory = 'all';
+      let previewSkin = SKINS[0];
+      let previewRole = 'striker';
+      let celebratePose = false;
+      let audioCtx = null;
+
+      try {
+        const sc = localStorage.getItem(COINS_KEY);
+        if (sc !== null) goldCoins = parseInt(sc, 10) || 0;
+        const sk = localStorage.getItem(COUPONS_KEY);
+        if (sk !== null) coupons = parseInt(sk, 10) || 0;
+        const su = localStorage.getItem(UNLOCKED_KEY);
+        if (su) {
+          const parsed = JSON.parse(su);
+          if (Array.isArray(parsed)) unlockedItems = parsed;
+        }
+        const sp = localStorage.getItem(EQUIPPED_PLAYER_KEY);
+        if (sp) equippedPlayer = sp;
+        const scr = localStorage.getItem(CROWN_KEY);
+        if (scr === '1') hasCrownEquipped = true;
+      } catch (e) {}
+
+      const initialMatch = SKINS.find(function (s) { return s.id === equippedPlayer; });
+      if (initialMatch) previewSkin = initialMatch;
+
+      const coinBalanceEl = document.getElementById('coin-balance');
+      const couponBalanceEl = document.getElementById('coupon-balance');
+      const convertCouponBtn = document.getElementById('convert-coupon-btn');
+      const unlockedCounterEl = document.getElementById('unlocked-counter');
+      const skinsGrid = document.getElementById('skins-grid');
+      const catTabs = document.querySelectorAll('.cat-tab');
+
+      const previewAvatarSvg = document.getElementById('preview-avatar-svg');
+      const pvArmL = document.getElementById('pv-arm-l');
+      const pvArmR = document.getElementById('pv-arm-r');
+      const pvHandL = document.getElementById('pv-hand-l');
+      const pvHandR = document.getElementById('pv-hand-r');
+      const pvJersey = document.getElementById('pv-jersey');
+      const pvNumber = document.getElementById('pv-number');
+      const pvHeadgear = document.getElementById('pv-headgear');
+      const pvCrown = document.getElementById('pv-crown');
+
+      const previewRarityBadge = document.getElementById('preview-rarity-badge');
+      const previewRoleBadge = document.getElementById('preview-role-badge');
+      const previewTitle = document.getElementById('preview-title');
+      const previewDesc = document.getElementById('preview-desc');
+      const previewNumStat = document.getElementById('preview-num-stat');
+      const previewRarityStat = document.getElementById('preview-rarity-stat');
+      const previewPriceStat = document.getElementById('preview-price-stat');
+      const previewActionBtn = document.getElementById('preview-action-btn');
+      const previewActionLabel = document.getElementById('preview-action-label');
+      const shopFeedback = document.getElementById('shop-feedback');
+
+      const roleStrikerBtn = document.getElementById('role-striker-btn');
+      const roleKeeperBtn = document.getElementById('role-keeper-btn');
+      const poseToggleBtn = document.getElementById('pose-toggle-btn');
+
+      function playChime(freq) {
+        try {
+          if (!audioCtx) {
+            const AudioContext = window.AudioContext || window.webkitAudioContext;
+            if (AudioContext) audioCtx = new AudioContext();
+          }
+          if (!audioCtx) return;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+          gain.gain.setValueAtTime(0.1, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.18);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 0.18);
+        } catch (e) {}
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(COINS_KEY, String(goldCoins));
+          localStorage.setItem(COUPONS_KEY, String(coupons));
+          localStorage.setItem(UNLOCKED_KEY, JSON.stringify(unlockedItems));
+          localStorage.setItem(EQUIPPED_PLAYER_KEY, equippedPlayer);
+          localStorage.setItem(CROWN_KEY, hasCrownEquipped ? '1' : '0');
+        } catch (e) {}
+      }
+
+      function isSkinUnlocked(skin) {
+        return skin.price === 0 || unlockedItems.indexOf(skin.id) !== -1;
+      }
+
+      function isSkinEquipped(skin) {
+        if (skin.isCrown) return hasCrownEquipped;
+        return equippedPlayer === skin.id;
+      }
+
+      function updateHeaderBalances() {
+        coinBalanceEl.textContent = String(goldCoins);
+        couponBalanceEl.textContent = String(coupons);
+        const unlockedCount = SKINS.filter(isSkinUnlocked).length;
+        unlockedCounterEl.textContent = 'باز شده: ' + unlockedCount + ' از ' + SKINS.length;
+      }
+
+      function renderPreviewStage() {
+        const s = previewSkin;
+        const isKeeper = previewRole === 'keeper' || s.cat === 'keeper';
+        const activeColor = s.color || '#005128';
+
+        pvJersey.setAttribute('fill', activeColor);
+        pvArmL.setAttribute('fill', activeColor);
+        pvArmR.setAttribute('fill', activeColor);
+        pvNumber.textContent = isKeeper ? '1' : (s.isCrown ? '10' : s.number);
+        pvHeadgear.innerHTML = s.hair;
+
+        if (isKeeper) {
+          pvHandL.setAttribute('fill', '#FFFFFF');
+          pvHandR.setAttribute('fill', '#FFFFFF');
+          previewRoleBadge.textContent = 'دروازه‌بان';
+        } else {
+          pvHandL.setAttribute('fill', '#F3C6A5');
+          pvHandR.setAttribute('fill', '#F3C6A5');
+          previewRoleBadge.textContent = 'مهاجم';
+        }
+
+        pvCrown.hidden = !(s.isCrown || hasCrownEquipped);
+
+        previewRarityBadge.textContent = s.rarity;
+        previewTitle.textContent = s.name;
+        previewDesc.textContent = s.desc;
+        previewNumStat.textContent = '#' + s.number;
+        previewRarityStat.textContent = s.rarity;
+        previewPriceStat.textContent = s.price === 0 ? 'رایگان' : (s.price + ' سکه');
+
+        const unlocked = isSkinUnlocked(s);
+        const equipped = isSkinEquipped(s);
+        if (equipped) {
+          previewActionBtn.className = 'inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg';
+          previewActionLabel.textContent = 'فعال روی آواتار';
+        } else if (unlocked) {
+          previewActionBtn.className = 'inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low';
+          previewActionLabel.textContent = 'پوشیدن اسکین';
+        } else {
+          previewActionBtn.className = 'inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg';
+          previewActionLabel.textContent = 'خرید اسکین (' + s.price + ' سکه)';
+        }
+      }
+
+      function handleSkinAction(skin) {
+        const unlocked = isSkinUnlocked(skin);
+        if (unlocked) {
+          if (skin.isCrown) {
+            hasCrownEquipped = !hasCrownEquipped;
+          } else {
+            equippedPlayer = skin.id;
+          }
+          saveState();
+          playChime(600);
+          shopFeedback.textContent = skin.name + (isSkinEquipped(skin) ? ' روی آواتار فعال شد!' : ' برداشته شد.');
+        } else if (goldCoins >= skin.price) {
+          goldCoins -= skin.price;
+          unlockedItems.push(skin.id);
+          if (skin.isCrown) {
+            hasCrownEquipped = true;
+          } else {
+            equippedPlayer = skin.id;
+          }
+          saveState();
+          playChime(720);
+          shopFeedback.textContent = 'تبریک! ' + skin.name + ' با موفقیت خریداری و فعال شد.';
+        } else {
+          playChime(180);
+          shopFeedback.textContent = 'سکه کافی نداری! برای خرید ' + skin.name + ' به ' + skin.price + ' سکه نیاز داری.';
+        }
+        previewSkin = skin;
+        updateHeaderBalances();
+        renderPreviewStage();
+        renderCatalog();
+      }
+
+      function renderCatalog() {
+        skinsGrid.innerHTML = '';
+        const list = SKINS.filter(function (s) {
+          return activeCategory === 'all' || s.cat === activeCategory;
+        });
+
+        list.forEach(function (skin) {
+          const unlocked = isSkinUnlocked(skin);
+          const equipped = isSkinEquipped(skin);
+          const isSelected = previewSkin.id === skin.id;
+
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'h-full p-gutter-md rounded-md border ' +
+            (isSelected ? 'border-light-primary bg-light-surface-container-lowest shadow-sm' : 'border-light-outline-variant bg-light-surface-container-lowest') +
+            ' flex flex-col justify-between gap-gutter-sm cursor-pointer transition-colors duration-state-change hover:bg-light-surface-container-low';
+
+          const topRow = document.createElement('div');
+          topRow.className = 'flex items-center justify-between gap-gutter-xs';
+          const rarityBadge = document.createElement('span');
+          rarityBadge.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm';
+          rarityBadge.textContent = skin.rarity;
+          const numBadge = document.createElement('span');
+          numBadge.className = 'px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm tabular-nums';
+          numBadge.textContent = '#' + skin.number;
+          topRow.appendChild(rarityBadge);
+          topRow.appendChild(numBadge);
+          card.appendChild(topRow);
+
+          const thumbWrap = document.createElement('div');
+          thumbWrap.className = 'w-full py-gutter-sm rounded bg-pitch-turf flex items-center justify-center';
+          const handFill = skin.cat === 'keeper' ? '#FFFFFF' : '#F3C6A5';
+          thumbWrap.innerHTML =
+            '<svg width="78" height="94" viewBox="0 0 96 118" fill="none" xmlns="http://www.w3.org/2000/svg">' +
+              '<ellipse cx="48" cy="111" rx="25" ry="4.5" fill="rgba(0,0,0,0.3)"/>' +
+              '<rect x="29" y="72" width="17" height="16" rx="4" fill="#1E293B" stroke="#0F172A" stroke-width="1.8"/>' +
+              '<rect x="50" y="72" width="17" height="16" rx="4" fill="#1E293B" stroke="#0F172A" stroke-width="1.8"/>' +
+              '<rect x="31" y="86" width="13" height="16" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>' +
+              '<rect x="52" y="86" width="13" height="16" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>' +
+              '<rect x="31" y="88" width="13" height="3" fill="' + skin.color + '" opacity="0.65"/>' +
+              '<rect x="52" y="88" width="13" height="3" fill="' + skin.color + '" opacity="0.65"/>' +
+              '<rect x="29" y="100" width="17" height="9" rx="4" fill="#0F172A"/>' +
+              '<rect x="50" y="100" width="17" height="9" rx="4" fill="#0F172A"/>' +
+              '<rect x="13" y="39" width="13" height="28" rx="6" transform="rotate(8 19 39)" fill="' + skin.color + '" stroke="#181D18" stroke-width="1.8"/>' +
+              '<rect x="70" y="39" width="13" height="28" rx="6" transform="rotate(-8 76 39)" fill="' + skin.color + '" stroke="#181D18" stroke-width="1.8"/>' +
+              '<circle cx="17" cy="68" r="5" fill="' + handFill + '" stroke="#181D18" stroke-width="1.5"/>' +
+              '<circle cx="79" cy="68" r="5" fill="' + handFill + '" stroke="#181D18" stroke-width="1.5"/>' +
+              '<rect x="27" y="37" width="42" height="38" rx="8" fill="' + skin.color + '" stroke="#181D18" stroke-width="2"/>' +
+              '<path d="M39 37 Q48 44 57 37" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>' +
+              '<text x="48" y="63" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-size="18" font-weight="700">' + skin.number + '</text>' +
+              '<rect x="33" y="9" width="30" height="28" rx="12" fill="#F3C6A5" stroke="#181D18" stroke-width="2"/>' +
+              '<circle cx="42" cy="21" r="2.2" fill="#181D18"/>' +
+              '<circle cx="54" cy="21" r="2.2" fill="#181D18"/>' +
+              '<circle cx="42.7" cy="20.2" r="0.7" fill="#FFFFFF"/>' +
+              '<circle cx="54.7" cy="20.2" r="0.7" fill="#FFFFFF"/>' +
+              '<path d="M42 28 Q48 32 54 28" stroke="#181D18" stroke-width="2" stroke-linecap="round" fill="none"/>' +
+              skin.hair +
+              (skin.isCrown ? '<path d="M35 7 L38 0 L44 5 L48 -1 L52 5 L58 0 L61 7 Z" fill="#FBBF24" stroke="#78350F" stroke-width="1.5"/>' : '') +
+            '</svg>';
+          card.appendChild(thumbWrap);
+
+          const textWrap = document.createElement('div');
+          textWrap.className = 'flex flex-col gap-gutter-xs';
+          const title = document.createElement('h3');
+          title.className = 'font-title text-title-md text-light-on-surface';
+          title.textContent = skin.name;
+          const desc = document.createElement('p');
+          desc.className = 'font-body text-label-sm text-light-on-surface-variant text-pretty';
+          desc.textContent = skin.desc;
+          textWrap.appendChild(title);
+          textWrap.appendChild(desc);
+          card.appendChild(textWrap);
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          if (equipped) {
+            btn.className = 'w-full py-gutter-xs px-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-sm';
+            btn.textContent = 'فعال روی آواتار';
+          } else if (unlocked) {
+            btn.className = 'w-full py-gutter-xs px-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container-low';
+            btn.textContent = 'انتخاب و پوشیدن';
+          } else {
+            btn.className = 'w-full py-gutter-xs px-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-sm';
+            btn.textContent = 'خرید (' + skin.price + ' سکه)';
+          }
+
+          card.addEventListener('click', function () {
+            previewSkin = skin;
+            renderPreviewStage();
+            renderCatalog();
+          });
+
+          btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            handleSkinAction(skin);
+          });
+
+          card.appendChild(btn);
+          skinsGrid.appendChild(card);
+        });
+      }
+
+      previewActionBtn.addEventListener('click', function () {
+        handleSkinAction(previewSkin);
+      });
+
+      convertCouponBtn.addEventListener('click', function () {
+        if (coupons >= 1) {
+          coupons -= 1;
+          goldCoins += 50;
+          saveState();
+          updateHeaderBalances();
+          playChime(680);
+          shopFeedback.textContent = '۱ کوپن با موفقیت به ۵۰ سکه طلا تبدیل شد!';
+        } else {
+          playChime(180);
+          shopFeedback.textContent = 'کوپن کافی نداری! در زمین بازی هر ۱۰ گل ۱ کوپن جایزه می‌گیری.';
+        }
+      });
+
+      roleStrikerBtn.addEventListener('click', function () {
+        previewRole = 'striker';
+        roleStrikerBtn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm border border-light-primary';
+        roleKeeperBtn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant';
+        renderPreviewStage();
+      });
+
+      roleKeeperBtn.addEventListener('click', function () {
+        previewRole = 'keeper';
+        roleKeeperBtn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm border border-light-primary';
+        roleStrikerBtn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant';
+        renderPreviewStage();
+      });
+
+      poseToggleBtn.addEventListener('click', function () {
+        celebratePose = !celebratePose;
+        if (celebratePose) {
+          previewAvatarSvg.classList.remove('animate-roblox-idle');
+          previewAvatarSvg.classList.add('animate-roblox-celebrate');
+        } else {
+          previewAvatarSvg.classList.remove('animate-roblox-celebrate');
+          previewAvatarSvg.classList.add('animate-roblox-idle');
+        }
+      });
+
+      catTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCategory = tab.getAttribute('data-cat');
+          catTabs.forEach(function (t) {
+            t.className = t === tab
+              ? 'cat-tab px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm'
+              : 'cat-tab px-gutter-md py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm';
+          });
+          renderCatalog();
+        });
+      });
+
+      roleStrikerBtn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm border border-light-primary';
+      roleKeeperBtn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant';
+
+      updateHeaderBalances();
+      renderPreviewStage();
+      renderCatalog();
+    })();
+  </script>
+
+
+
+</body></html>

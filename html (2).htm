@@ -1,0 +1,725 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>داشبورد و پروفایل من — Daylight Pitch Arcade</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E85D04',
+        'pitch-turf': '#166C3B',
+        'pitch-turf-light': '#358652',
+        'success': '#146B3A',
+        'light-primary': '#005128',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#146B3A',
+        'light-on-primary-container': '#97E9AB',
+        'light-secondary': '#A33E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD6C1A',
+        'light-on-secondary-container': '#581E00',
+        'light-tertiary': '#792B38',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FBF3',
+        'light-on-background': '#181D18',
+        'light-surface': '#F7FBF3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5ED',
+        'light-surface-container': '#EBEFE8',
+        'light-surface-container-high': '#E5E9E2',
+        'light-on-surface': '#181D18',
+        'light-surface-variant': '#DBE5D9',
+        'light-on-surface-variant': '#3F4940',
+        'light-outline': '#6F7A70',
+        'light-outline-variant': '#BFC9BE',
+        'dark-primary': '#87D89C',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#146B3A',
+        'dark-on-primary-container': '#97E9AB',
+        'dark-secondary': '#FFB596',
+        'dark-on-secondary': '#581E00',
+        'dark-secondary-container': '#F26411',
+        'dark-on-secondary-container': '#3B1200',
+        'dark-tertiary': '#FFB2B9',
+        'dark-on-tertiary': '#5D1523',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101410',
+        'dark-on-background': '#E0E4DD',
+        'dark-surface': '#101410',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D18',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#272B27',
+        'dark-on-surface': '#E0E4DD',
+        'dark-surface-variant': '#3F4940',
+        'dark-on-surface-variant': '#BFC9BE',
+        'dark-outline': '#899389',
+        'dark-outline-variant': '#3F4940',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Rubik"', 'sans-serif'],
+        'headline': ['"Rubik"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'shot-flight': '380ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'shot-flight': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'shot-flight': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @keyframes avatar-float {
+      0%, 100% { transform: translateY(0px) scaleY(1); }
+      50% { transform: translateY(-4px) scaleY(1.02); }
+    }
+    .animate-avatar-float {
+      animation: avatar-float 1.6s ease-in-out infinite;
+      transform-origin: center bottom;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <main class="min-h-[1024px] w-full flex flex-col items-center p-page-margin md:p-gutter-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="w-full max-w-4xl mx-auto flex flex-col gap-gutter-md">
+
+      <!-- Contextual Header -->
+      <header data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md md:px-gutter-lg md:py-gutter-md shadow-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="../penalty-shootout/PenaltyShootout.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            <span data-design-text-token="label-sm">بازگشت به زمین بازی</span>
+          </a>
+
+          <div class="flex flex-col">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">داشبورد و پروفایل من</h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">خلاصه عملکرد، دارایی‌ها، دستاوردها و تجهیزات فعال بازیکن</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg" aria-label="موجودی سکه طلا">
+            <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">monetization_on</span>
+            <span id="dash-coins" class="font-mono tabular-nums">30</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">سکه</span>
+          </div>
+
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg" aria-label="موجودی کوپن">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">confirmation_number</span>
+            <span id="dash-coupons" class="font-mono tabular-nums">0</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-light-on-surface-variant">کوپن</span>
+          </div>
+
+          <a href="../roblox-avatar-shop/RobloxAvatarShop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change hover:bg-light-primary-container active:scale-95">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+            <span data-design-text-token="label-sm">فروشگاه اسکین‌ها</span>
+          </a>
+
+          <a id="auth-nav-btn" href="../auth/Auth.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_circle</span>
+            <span id="auth-nav-label">ورود / ثبت‌نام</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Player Identity & Rank Card -->
+      <section aria-label="کارت هویت بازیکن" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md md:p-gutter-lg shadow-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+        <div class="md:col-span-4 rounded-md bg-pitch-turf border border-light-outline-variant p-gutter-md flex flex-col items-center justify-center gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs">
+            <span id="profile-rank-pill" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-sm">بازیکن تازه‌کار</span>
+          </div>
+
+          <img id="profile-photo-img" src alt="عکس پروفایل بازیکن" hidden class="w-32 h-32 rounded-full object-cover border-2 border-light-surface-container-lowest shadow-sm">
+
+          <svg id="profile-avatar-svg" class="animate-avatar-float" width="132" height="160" viewBox="0 0 96 118" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="48" cy="112" rx="28" ry="5" fill="rgba(0,0,0,0.34)"></ellipse>
+            <rect x="29" y="72" width="17" height="16" rx="4" fill="#1E293B" stroke="#0F172A" stroke-width="1.8"></rect>
+            <rect x="50" y="72" width="17" height="16" rx="4" fill="#1E293B" stroke="#0F172A" stroke-width="1.8"></rect>
+            <rect x="31" y="86" width="13" height="16" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"></rect>
+            <rect x="52" y="86" width="13" height="16" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"></rect>
+            <rect x="31" y="88" width="13" height="3" fill="#005128" opacity="0.65"></rect>
+            <rect x="52" y="88" width="13" height="3" fill="#005128" opacity="0.65"></rect>
+            <rect x="29" y="100" width="17" height="9" rx="4" fill="#0F172A"></rect>
+            <rect x="50" y="100" width="17" height="9" rx="4" fill="#0F172A"></rect>
+            <rect id="pf-arm-l" x="13" y="39" width="13" height="28" rx="6" transform="rotate(8 19 39)" fill="#005128" stroke="#181D18" stroke-width="1.8"></rect>
+            <rect id="pf-arm-r" x="70" y="39" width="13" height="28" rx="6" transform="rotate(-8 76 39)" fill="#005128" stroke="#181D18" stroke-width="1.8"></rect>
+            <circle cx="17" cy="68" r="5.5" fill="#F3C6A5" stroke="#181D18" stroke-width="1.6"></circle>
+            <circle cx="79" cy="68" r="5.5" fill="#F3C6A5" stroke="#181D18" stroke-width="1.6"></circle>
+            <rect id="pf-jersey" x="27" y="37" width="42" height="38" rx="8" fill="#005128" stroke="#181D18" stroke-width="2"></rect>
+            <path d="M39 37 Q48 44 57 37" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.5"></path>
+            <text id="pf-number" x="48" y="63" text-anchor="middle" fill="#FFFFFF" font-family="Space Mono, monospace" font-size="18" font-weight="700">10</text>
+            <rect x="33" y="9" width="30" height="28" rx="12" fill="#F3C6A5" stroke="#181D18" stroke-width="2"></rect>
+            <circle cx="42" cy="21" r="2.2" fill="#181D18"></circle>
+            <circle cx="54" cy="21" r="2.2" fill="#181D18"></circle>
+            <circle cx="42.7" cy="20.2" r="0.7" fill="#FFFFFF"></circle>
+            <circle cx="54.7" cy="20.2" r="0.7" fill="#FFFFFF"></circle>
+            <path d="M42 28 Q48 32 54 28" stroke="#181D18" stroke-width="2" stroke-linecap="round" fill="none"></path>
+            <g id="pf-headgear">
+              <rect x="32" y="5" width="32" height="8" rx="4" fill="#181D18"></rect>
+            </g>
+            <g id="pf-crown" hidden>
+              <path d="M35 7 L38 0 L44 5 L48 -1 L52 5 L58 0 L61 7 Z" fill="#FBBF24" stroke="#78350F" stroke-width="1.5"></path>
+            </g>
+          </svg>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-xs">
+            <label class="cursor-pointer inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+              <span>تغییر عکس</span>
+              <input id="photo-upload-input" type="file" accept="image/*" class="sr-only">
+            </label>
+            <button id="photo-reset-btn" type="button" hidden class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest text-light-secondary font-label text-label-sm border border-light-outline-variant">نمایش آواتار</button>
+          </div>
+        </div>
+
+        <div class="md:col-span-8 flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">پروفایل فعال بازیکن</span>
+                <span id="profile-handle-display" class="font-mono text-label-sm text-light-on-surface-variant" dir="ltr">@player_10</span>
+              </div>
+              <h2 id="profile-name-display" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">قهرمان پنالتی</h2>
+              <p id="profile-bio-display" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">مهاجم تخصصی ضربات ایستگاهی و شکارچی زاویه بالا</p>
+            </div>
+
+            <button id="edit-profile-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+              <span>ویرایش نمایه</span>
+            </button>
+          </div>
+
+          <!-- Inline Edit Form (Hidden by default) -->
+          <form id="edit-profile-form" hidden class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface-variant">نام</span>
+                <input id="profile-firstname-input" type="text" maxlength="20" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-xs focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface-variant">نام خانوادگی</span>
+                <input id="profile-lastname-input" type="text" maxlength="24" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-xs focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface-variant">نام کاربری (نمایه)</span>
+                <input id="profile-username-input" type="text" maxlength="24" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-body-md px-gutter-sm py-gutter-xs focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface-variant">شعار ورزشی</span>
+                <input id="profile-bio-input" type="text" maxlength="56" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-xs focus:border-light-primary focus:ring-0">
+              </label>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="submit" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container">ذخیره تغییرات</button>
+              <button id="cancel-edit-btn" type="button" class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm">انصراف</button>
+            </div>
+          </form>
+
+          <!-- Glanceable Career Metrics -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm">
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">کل گل‌ها</span>
+              <span id="stat-total-goals" class="font-mono text-title-lg text-light-primary tabular-nums">0</span>
+            </div>
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">بهترین رکورد</span>
+              <span id="stat-best-streak" class="font-mono text-title-lg text-light-secondary tabular-nums">0</span>
+            </div>
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">زمان بازی</span>
+              <span id="stat-playtime" class="font-mono text-title-lg text-light-on-surface tabular-nums">00:00</span>
+            </div>
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant">آیتم‌های باز</span>
+              <span id="stat-unlocked" class="font-mono text-title-lg text-light-on-surface tabular-nums">2</span>
+            </div>
+          </div>
+
+          <p id="profile-feedback" role="status" class="font-label text-label-sm text-light-primary">آمار شما به‌صورت خودکار با زمین بازی و فروشگاه همگام‌سازی می‌شود.</p>
+        </div>
+      </section>
+
+      <!-- Active Loadout & Milestones Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+
+        <!-- Active Loadout Card -->
+        <section aria-label="تجهیزات فعال فعلی" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md md:p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface">تجهیزات فعال مسابقه</h2>
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">sports_soccer</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant">اسکین مهاجم فعال</span>
+                <span id="loadout-player" class="font-title text-label-lg text-light-on-surface">کیت استادیوم کلاسیک</span>
+              </div>
+              <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant">توپ انتخابی</span>
+                <span id="loadout-ball" class="font-title text-label-lg text-light-on-surface">توپ کلاسیک سفید</span>
+              </div>
+              <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant">استادیوم خانگی</span>
+                <span id="loadout-stadium" class="font-title text-label-lg text-light-on-surface">ورزشگاه آزادی</span>
+              </div>
+              <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant">تاج قهرمانی</span>
+                <span id="loadout-crown" class="font-title text-label-lg text-light-secondary">غیرفعال</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="../penalty-shootout/PenaltyShootout.html" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              <span>شروع مسابقه</span>
+            </a>
+            <a href="../roblox-avatar-shop/RobloxAvatarShop.html" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">checkroom</span>
+              <span>تغییر اسکین</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Milestones & Achievements Card -->
+        <section aria-label="دستاوردها و ماموریت‌های بازیکن" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md md:p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface">دستاوردها و ماموریت‌ها</h2>
+              <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">emoji_events</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <!-- Goal Coupon Milestone -->
+              <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-label-lg text-light-on-surface">ماشین گلزنی (هر ۱۰ گل = ۱ کوپن)</span>
+                  <span id="milestone-goals-text" class="font-mono text-label-sm text-light-primary tabular-nums">0/10</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                  <div id="milestone-goals-bar" class="h-2 rounded-full bg-light-primary transition-all duration-state-change" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <!-- 5-min Playtime Milestone -->
+              <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-label-lg text-light-on-surface">حضور در زمین (۵ دقیقه = ۱۵۰ کوپن)</span>
+                  <span id="milestone-time-text" class="font-mono text-label-sm text-light-secondary tabular-nums">0/5 دقیقه</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                  <div id="milestone-time-bar" class="h-2 rounded-full bg-light-secondary transition-all duration-state-change" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <!-- Streak Mastery -->
+              <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-label-lg text-light-on-surface">رکورد ضربات متوالی (هدف: ۵ گل)</span>
+                  <span id="milestone-streak-text" class="font-mono text-label-sm text-light-primary tabular-nums">0/5</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                  <div id="milestone-streak-bar" class="h-2 rounded-full bg-light-primary transition-all duration-state-change" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Isolated Danger Action -->
+          <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">مدیریت داده‌های ذخیره شده</span>
+            <button id="reset-stats-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-error-container text-light-on-error-container font-label text-label-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">restart_alt</span>
+              <span id="reset-stats-label">بازنشانی آمار</span>
+            </button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Invite Friends & 1000-Coupon Referral Card -->
+      <section aria-label="دعوت از دوستان و دریافت ۱۰۰۰ کوپن" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md md:p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">card_giftcard</span>
+              <h2 class="font-title text-title-lg text-light-on-surface">معرفی به دوستان — ۱۰۰۰ کوپن هدیه!</h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-balance">
+              کد دعوت اختصاصی خودت را برای دوستانت بفرست؛ به ازای هر دوست جدید که با کد تو وارد شود، ۱۰۰۰ کوپن جایزه می‌گیری.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center">
+              <span class="font-label text-label-sm text-light-on-surface-variant">دوستان دعوت‌شده</span>
+              <span id="referral-count" class="font-mono text-title-lg text-light-primary tabular-nums">0</span>
+            </div>
+            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center">
+              <span class="font-label text-label-sm text-light-on-surface-variant">کوپن هدیه</span>
+              <span id="referral-earned" class="font-mono text-title-lg text-light-secondary tabular-nums">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-center">
+          <div class="md:col-span-5 p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-light-on-surface-variant">کد دعوت اختصاصی</span>
+              <span id="referral-code-text" class="font-mono text-title-md text-light-primary tabular-nums" dir="ltr">PITCH-1000</span>
+            </div>
+            <button id="copy-referral-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+              <span>کپی کد</span>
+            </button>
+          </div>
+
+          <div class="md:col-span-7 flex flex-wrap items-center gap-gutter-sm">
+            <input id="friend-invite-input" type="text" placeholder="نام یا ایمیل دوستت را بنویس (مثلاً: رضا)" class="flex-1 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md px-gutter-sm py-gutter-sm focus:border-light-primary focus:ring-0">
+            <button id="invite-friend-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-sm transition-colors duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+              <span>دعوت و دریافت ۱۰۰۰ کوپن</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const KEYS = {
+        coins: 'stitch_penalty_coins',
+        coupons: 'stitch_penalty_coupons',
+        unlocked: 'stitch_penalty_unlocked',
+        player: 'stitch_penalty_player',
+        ball: 'stitch_penalty_ball',
+        stadium: 'stitch_penalty_stadium',
+        goals: 'stitch_penalty_total_goals',
+        streak: 'stitch_penalty_best_streak',
+        playtime: 'stitch_penalty_playtime',
+        crown: 'stitch_penalty_roblox_crown',
+        name: 'stitch_penalty_profile_name',
+        firstName: 'stitch_penalty_profile_first_name',
+        lastName: 'stitch_penalty_profile_last_name',
+        username: 'stitch_penalty_profile_username',
+        bio: 'stitch_penalty_profile_bio',
+        photo: 'stitch_penalty_profile_photo',
+        loggedIn: 'stitch_penalty_logged_in',
+        refCount: 'stitch_penalty_referral_count'
+      };
+
+      const PLAYER_MAP = {
+        default: { name: 'کیت استادیوم کلاسیک', number: '10', color: '#005128', hair: '<rect x="32" y="5" width="32" height="8" rx="4" fill="#181D18"/>' },
+        messi: { name: 'کیت کلاسیک لیونل مسی', number: '10', color: '#0284C7', hair: '<rect x="32" y="5" width="32" height="8" rx="4" fill="#3E2723"/><rect x="36" y="30" width="24" height="5" rx="2.5" fill="#3E2723" opacity="0.85"/>' },
+        ronaldo: { name: 'کیت آتشین کریستیانو رونالدو', number: '7', color: '#BA1A1A', hair: '<path d="M32 12 L37 2 L43 7 L48 1 L53 7 L59 2 L64 12 Z" fill="#181D18"/>' },
+        maradona: { name: 'کیت افسانه‌ای دیگو مارادونا', number: '10', color: '#2563EB', hair: '<rect x="29" y="3" width="38" height="11" rx="5" fill="#181D18"/><rect x="28" y="9" width="6" height="11" rx="3" fill="#181D18"/><rect x="62" y="9" width="6" height="11" rx="3" fill="#181D18"/>' },
+        neymar: { name: 'نیمار جونیور طلایی', number: '10', color: '#D97706', hair: '<rect x="32" y="3" width="32" height="9" rx="4.5" fill="#FBBF24"/>' },
+        mbappe: { name: 'کیلیان امباپه آبی', number: '9', color: '#1E3A8A', hair: '<rect x="33" y="6" width="30" height="6" rx="3" fill="#181D18"/>' },
+        keeper_cyber: { name: 'دروازه‌بان ربات سایبری', number: '1', color: '#0284C7', hair: '<rect x="31" y="5" width="34" height="9" rx="4" fill="#334155" stroke="#181D18" stroke-width="1.5"/><rect x="35" y="16" width="26" height="8" rx="4" fill="#38BDF8" stroke="#181D18" stroke-width="1.5"/>' },
+        keeper_knight: { name: 'شوالیه افسانه‌ای دروازه', number: '1', color: '#475569', hair: '<rect x="31" y="4" width="34" height="14" rx="5" fill="#94A3B8" stroke="#181D18" stroke-width="1.8"/><rect x="38" y="16" width="20" height="5" rx="2" fill="#181D18"/>' }
+      };
+
+      const BALL_MAP = {
+        classic: 'توپ کلاسیک سفید',
+        gold: 'توپ طلایی قهرمانی',
+        flame: 'توپ شوت آتشین',
+        galaxy: 'توپ کهکشانی'
+      };
+
+      const STADIUM_MAP = {
+        azadi: 'ورزشگاه آزادی',
+        bernabeu: 'سانتیاگو برنابئو',
+        campnou: 'نوکمپ بارسلونا',
+        wembley: 'ومبلی لندن'
+      };
+
+      function getVal(key, fallback) {
+        try {
+          const v = localStorage.getItem(key);
+          return v !== null ? v : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function setVal(key, val) {
+        try {
+          localStorage.setItem(key, String(val));
+        } catch (e) {}
+      }
+
+      function formatTime(totalSec) {
+        const mins = Math.floor(totalSec / 60);
+        const secs = totalSec % 60;
+        return String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+      }
+
+      function renderProfile() {
+        const coins = parseInt(getVal(KEYS.coins, '30'), 10) || 0;
+        const coupons = parseInt(getVal(KEYS.coupons, '0'), 10) || 0;
+        const goals = parseInt(getVal(KEYS.goals, '0'), 10) || 0;
+        const streak = parseInt(getVal(KEYS.streak, '0'), 10) || 0;
+        const playtime = parseInt(getVal(KEYS.playtime, '0'), 10) || 0;
+        const refCount = parseInt(getVal(KEYS.refCount, '0'), 10) || 0;
+        const playerKey = getVal(KEYS.player, 'default');
+        const ballKey = getVal(KEYS.ball, 'classic');
+        const stadiumKey = getVal(KEYS.stadium, 'azadi');
+        const hasCrown = getVal(KEYS.crown, '0') === '1';
+        const isLoggedIn = getVal(KEYS.loggedIn, '0') === '1';
+
+        const firstName = getVal(KEYS.firstName, 'قهرمان');
+        const lastName = getVal(KEYS.lastName, 'پنالتی');
+        const fullName = getVal(KEYS.name, firstName + ' ' + lastName);
+        const username = getVal(KEYS.username, 'player_10');
+        const profileBio = getVal(KEYS.bio, 'مهاجم تخصصی ضربات ایستگاهی و شکارچی زاویه بالا');
+        const photoData = getVal(KEYS.photo, '');
+
+        let unlockedList = ['default', 'ball_classic'];
+        try {
+          const raw = localStorage.getItem(KEYS.unlocked);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) unlockedList = parsed;
+          }
+        } catch (e) {}
+
+        document.getElementById('dash-coins').textContent = String(coins);
+        document.getElementById('dash-coupons').textContent = String(coupons);
+        document.getElementById('stat-total-goals').textContent = String(goals);
+        document.getElementById('stat-best-streak').textContent = String(streak);
+        document.getElementById('stat-playtime').textContent = formatTime(playtime);
+        document.getElementById('stat-unlocked').textContent = String(unlockedList.length);
+
+        document.getElementById('referral-count').textContent = String(refCount);
+        document.getElementById('referral-earned').textContent = String(refCount * 1000);
+        document.getElementById('referral-code-text').textContent = 'PITCH-' + (username.replace(/[^a-zA-Z0-9]/g, '').toUpperCase().slice(0, 5) || '1000');
+
+        document.getElementById('profile-name-display').textContent = fullName;
+        document.getElementById('profile-handle-display').textContent = '@' + username;
+        document.getElementById('profile-bio-display').textContent = profileBio;
+
+        document.getElementById('profile-firstname-input').value = firstName;
+        document.getElementById('profile-lastname-input').value = lastName;
+        document.getElementById('profile-username-input').value = username;
+        document.getElementById('profile-bio-input').value = profileBio;
+
+        document.getElementById('auth-nav-label').textContent = isLoggedIn ? 'تغییر حساب / خروج' : 'ورود / ثبت‌نام';
+
+        const photoImg = document.getElementById('profile-photo-img');
+        const avatarSvg = document.getElementById('profile-avatar-svg');
+        const photoResetBtn = document.getElementById('photo-reset-btn');
+        if (photoData) {
+          photoImg.src = photoData;
+          photoImg.hidden = false;
+          avatarSvg.hidden = true;
+          photoResetBtn.hidden = false;
+        } else {
+          photoImg.hidden = true;
+          avatarSvg.hidden = false;
+          photoResetBtn.hidden = true;
+        }
+
+        const rankEl = document.getElementById('profile-rank-pill');
+        if (goals >= 30) rankEl.textContent = 'اسطوره ضربات پنالتی';
+        else if (goals >= 10) rankEl.textContent = 'مهاجم حرفه‌ای';
+        else rankEl.textContent = 'بازیکن تازه‌کار';
+
+        const pInfo = PLAYER_MAP[playerKey] || PLAYER_MAP.default;
+        document.getElementById('pf-jersey').setAttribute('fill', pInfo.color);
+        document.getElementById('pf-arm-l').setAttribute('fill', pInfo.color);
+        document.getElementById('pf-arm-r').setAttribute('fill', pInfo.color);
+        document.getElementById('pf-number').textContent = pInfo.number;
+        document.getElementById('pf-headgear').innerHTML = pInfo.hair;
+        document.getElementById('pf-crown').hidden = !hasCrown;
+
+        document.getElementById('loadout-player').textContent = pInfo.name;
+        document.getElementById('loadout-ball').textContent = BALL_MAP[ballKey] || BALL_MAP.classic;
+        document.getElementById('loadout-stadium').textContent = STADIUM_MAP[stadiumKey] || STADIUM_MAP.azadi;
+        document.getElementById('loadout-crown').textContent = hasCrown ? 'فعال روی سر' : 'غیرفعال';
+
+        const goalMod = goals % 10;
+        document.getElementById('milestone-goals-text').textContent = goalMod + '/10';
+        document.getElementById('milestone-goals-bar').style.width = Math.min(100, (goalMod / 10) * 100) + '%';
+
+        const minsPlayed = Math.min(5, Math.floor(playtime / 60));
+        document.getElementById('milestone-time-text').textContent = minsPlayed + '/5 دقیقه';
+        document.getElementById('milestone-time-bar').style.width = Math.min(100, (playtime / 300) * 100) + '%';
+
+        const streakClamped = Math.min(5, streak);
+        document.getElementById('milestone-streak-text').textContent = streakClamped + '/5';
+        document.getElementById('milestone-streak-bar').style.width = Math.min(100, (streakClamped / 5) * 100) + '%';
+      }
+
+      const editBtn = document.getElementById('edit-profile-btn');
+      const editForm = document.getElementById('edit-profile-form');
+      const cancelEditBtn = document.getElementById('cancel-edit-btn');
+      const feedbackEl = document.getElementById('profile-feedback');
+
+      editBtn.addEventListener('click', function () {
+        editForm.hidden = !editForm.hidden;
+      });
+
+      cancelEditBtn.addEventListener('click', function () {
+        editForm.hidden = true;
+      });
+
+      editForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const fn = document.getElementById('profile-firstname-input').value.trim() || 'قهرمان';
+        const ln = document.getElementById('profile-lastname-input').value.trim() || 'پنالتی';
+        const un = document.getElementById('profile-username-input').value.trim().replace(/^@/, '') || 'player_10';
+        const newBio = document.getElementById('profile-bio-input').value.trim() || 'مهاجم تخصصی ضربات ایستگاهی و شکارچی زاویه بالا';
+        setVal(KEYS.firstName, fn);
+        setVal(KEYS.lastName, ln);
+        setVal(KEYS.name, fn + ' ' + ln);
+        setVal(KEYS.username, un);
+        setVal(KEYS.bio, newBio);
+        editForm.hidden = true;
+        renderProfile();
+        feedbackEl.textContent = 'مشخصات نام، نام خانوادگی و نمایه ذخیره شد.';
+      });
+
+      const photoInput = document.getElementById('photo-upload-input');
+      photoInput.addEventListener('change', function (e) {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          if (ev.target && typeof ev.target.result === 'string') {
+            setVal(KEYS.photo, ev.target.result);
+            renderProfile();
+            feedbackEl.textContent = 'عکس پروفایل جدید با موفقیت ثبت شد!';
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+
+      document.getElementById('photo-reset-btn').addEventListener('click', function () {
+        try { localStorage.removeItem(KEYS.photo); } catch (e) {}
+        renderProfile();
+        feedbackEl.textContent = 'نمایش آواتار ورزشی فعال شد.';
+      });
+
+      document.getElementById('copy-referral-btn').addEventListener('click', function () {
+        const code = document.getElementById('referral-code-text').textContent;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code);
+          }
+        } catch (e) {}
+        feedbackEl.textContent = 'کد دعوت (' + code + ') کپی شد! برای دوستانت بفرست تا ۱۰۰۰ کوپن بگیری.';
+      });
+
+      document.getElementById('invite-friend-btn').addEventListener('click', function () {
+        const friendInput = document.getElementById('friend-invite-input');
+        const friendName = friendInput.value.trim() || 'دوست جدید';
+        const curCoupons = parseInt(getVal(KEYS.coupons, '0'), 10) || 0;
+        const curRefs = parseInt(getVal(KEYS.refCount, '0'), 10) || 0;
+        setVal(KEYS.coupons, curCoupons + 1000);
+        setVal(KEYS.refCount, curRefs + 1);
+        friendInput.value = '';
+        renderProfile();
+        feedbackEl.textContent = 'دعوت از ' + friendName + ' ثبت شد و ۱۰۰۰ کوپن هدیه به حساب شما اضافه شد!';
+      });
+
+      let confirmReset = false;
+      const resetBtn = document.getElementById('reset-stats-btn');
+      const resetLabel = document.getElementById('reset-stats-label');
+      resetBtn.addEventListener('click', function () {
+        if (!confirmReset) {
+          confirmReset = true;
+          resetLabel.textContent = 'تایید بازنشانی آمار';
+          feedbackEl.textContent = 'برای بازنشانی آمار گل‌ها و زمان بازی دوباره کلیک کنید.';
+          return;
+        }
+        setVal(KEYS.goals, 0);
+        setVal(KEYS.streak, 0);
+        setVal(KEYS.playtime, 0);
+        confirmReset = false;
+        resetLabel.textContent = 'بازنشانی آمار';
+        renderProfile();
+        feedbackEl.textContent = 'آمار گل‌ها، رکورد و زمان بازی بازنشانی شد.';
+      });
+
+      renderProfile();
+    })();
+  </script>
+
+
+</body></html>
